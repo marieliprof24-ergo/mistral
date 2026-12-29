@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200">
+  <circle cx="80" cy="80" r="50" fill="#1F3B57"/>
+  <path d="M58 102C60 70 82 48 112 48C110 80 88 106 58 102Z" fill="#4F7F5B"/>
+  <path d="M69 93C81 81 93 68 103 57C96 74 84 87 69 93Z" fill="#F5F1E8"/>
+  <text x="150" y="88" font-family="Lato, Source Sans Pro, Arial, sans-serif" font-size="54" font-weight="700">
+    <tspan fill="#1F3B57">préva</tspan><tspan fill="#C65D3B"> ergo</tspan>
+  </text>
+  <text x="153" y="126" font-family="Lato, Source Sans Pro, Arial, sans-serif" font-size="20" fill="#3E6B8A">Ergonomie &amp; prévention des risques</text>
+</svg>

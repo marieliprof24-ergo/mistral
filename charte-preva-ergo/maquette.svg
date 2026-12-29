@@ -15,8 +15,8 @@
   </g>
   <g>
     <circle cx="82" cy="72" r="28" fill="#2C3E50"/>
-    <path d="M66 82C66 58 82 46 102 49C99 72 86 88 66 82Z" fill="#7A9B76"/>
-    <path d="M69 88C79 74 89 64 102 49" fill="none" stroke="#F5F1E8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M68 84C69 62 84 47 104 48C102 70 88 88 68 84Z" fill="#7A9B76"/>
+    <path d="M75 80C83 71 92 61 100 54C95 66 86 76 75 80Z" fill="#F5F1E8"/>
     <text x="122" y="78" font-size="32" font-weight="700"><tspan fill="#2C3E50">préva</tspan><tspan fill="#C17A5A"> ergo</tspan></text>
     <text x="123" y="102" font-size="14" fill="#5A7A8C">Ergonomie et prévention des risques</text>
   </g>

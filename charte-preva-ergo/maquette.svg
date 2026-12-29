@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" font-family="Lato, Source Sans Pro, Arial, sans-serif">
   <defs>
     <linearGradient id="banner" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2C3E50"/>
-      <stop offset="1" stop-color="#C17A5A"/>
+      <stop offset="0" stop-color="#1F3B57"/>
+      <stop offset="1" stop-color="#C65D3B"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="1600" fill="#F5F1E8"/>
-  <g fill="none" stroke="#7A9B76" stroke-width="2" opacity="0.22">
+  <g fill="none" stroke="#4F7F5B" stroke-width="2" opacity="0.22">
     <path d="M-40 20C120 20 180 110 260 0"/>
     <path d="M-40 45C120 45 190 135 280 10"/>
     <path d="M-40 70C120 70 200 160 300 20"/>
@@ -14,105 +14,105 @@
     <path d="M-40 120C120 120 220 210 340 40"/>
   </g>
   <g>
-    <circle cx="82" cy="72" r="28" fill="#2C3E50"/>
-    <path d="M68 84C69 62 84 47 104 48C102 70 88 88 68 84Z" fill="#7A9B76"/>
+    <circle cx="82" cy="72" r="28" fill="#1F3B57"/>
+    <path d="M68 84C69 62 84 47 104 48C102 70 88 88 68 84Z" fill="#4F7F5B"/>
     <path d="M75 80C83 71 92 61 100 54C95 66 86 76 75 80Z" fill="#F5F1E8"/>
-    <text x="122" y="78" font-size="32" font-weight="700"><tspan fill="#2C3E50">préva</tspan><tspan fill="#C17A5A"> ergo</tspan></text>
-    <text x="123" y="102" font-size="14" fill="#5A7A8C">Ergonomie et prévention des risques</text>
+    <text x="122" y="78" font-size="32" font-weight="700"><tspan fill="#1F3B57">préva</tspan><tspan fill="#C65D3B"> ergo</tspan></text>
+    <text x="123" y="102" font-size="14" fill="#3E6B8A">Ergonomie et prévention des risques</text>
   </g>
   <text x="600" y="180" text-anchor="middle" font-size="48" font-weight="700">
-    <tspan fill="#2C3E50">Les facettes de l’</tspan><tspan fill="#C17A5A">ergonomie</tspan>
+    <tspan fill="#1F3B57">Les facettes de l’</tspan><tspan fill="#C65D3B">ergonomie</tspan>
   </text>
-  <text x="600" y="222" text-anchor="middle" font-size="22" fill="#5A7A8C">Agir sur toutes les composantes du travail, au service de la santé durable</text>
+  <text x="600" y="222" text-anchor="middle" font-size="22" fill="#3E6B8A">Agir sur toutes les composantes du travail, au service de la santé durable</text>
   <g>
-    <rect x="60" y="260" width="340" height="120" rx="4" fill="#FFFFFF" stroke="#C17A5A" stroke-width="2"/>
-    <text x="230" y="305" text-anchor="middle" font-size="24" font-weight="700" fill="#7A9B76">Santé</text>
-    <text x="230" y="340" text-anchor="middle" font-size="18" fill="#2C3E50">Prévenir les TMS et les RPS,</text>
-    <text x="230" y="365" text-anchor="middle" font-size="18" fill="#2C3E50">préserver la santé durable</text>
-    <rect x="430" y="260" width="340" height="120" rx="4" fill="#FFFFFF" stroke="#C17A5A" stroke-width="2"/>
-    <text x="600" y="305" text-anchor="middle" font-size="24" font-weight="700" fill="#C17A5A">Organisation</text>
-    <text x="600" y="340" text-anchor="middle" font-size="18" fill="#2C3E50">Améliorer les organisations</text>
-    <text x="600" y="365" text-anchor="middle" font-size="18" fill="#2C3E50">et fluidifier les flux</text>
-    <rect x="800" y="260" width="340" height="120" rx="4" fill="#FFFFFF" stroke="#C17A5A" stroke-width="2"/>
-    <text x="970" y="305" text-anchor="middle" font-size="24" font-weight="700" fill="#5A7A8C">Utilisateurs</text>
-    <text x="970" y="340" text-anchor="middle" font-size="18" fill="#2C3E50">Adapter les postes, espaces</text>
-    <text x="970" y="365" text-anchor="middle" font-size="18" fill="#2C3E50">et ateliers aux personnes</text>
+    <rect x="60" y="260" width="340" height="120" rx="4" fill="#FFFFFF" stroke="#C65D3B" stroke-width="2"/>
+    <text x="230" y="305" text-anchor="middle" font-size="24" font-weight="700" fill="#4F7F5B">Santé</text>
+    <text x="230" y="340" text-anchor="middle" font-size="18" fill="#1F3B57">Prévenir les TMS et les RPS,</text>
+    <text x="230" y="365" text-anchor="middle" font-size="18" fill="#1F3B57">préserver la santé durable</text>
+    <rect x="430" y="260" width="340" height="120" rx="4" fill="#FFFFFF" stroke="#C65D3B" stroke-width="2"/>
+    <text x="600" y="305" text-anchor="middle" font-size="24" font-weight="700" fill="#C65D3B">Organisation</text>
+    <text x="600" y="340" text-anchor="middle" font-size="18" fill="#1F3B57">Améliorer les organisations</text>
+    <text x="600" y="365" text-anchor="middle" font-size="18" fill="#1F3B57">et fluidifier les flux</text>
+    <rect x="800" y="260" width="340" height="120" rx="4" fill="#FFFFFF" stroke="#C65D3B" stroke-width="2"/>
+    <text x="970" y="305" text-anchor="middle" font-size="24" font-weight="700" fill="#3E6B8A">Utilisateurs</text>
+    <text x="970" y="340" text-anchor="middle" font-size="18" fill="#1F3B57">Adapter les postes, espaces</text>
+    <text x="970" y="365" text-anchor="middle" font-size="18" fill="#1F3B57">et ateliers aux personnes</text>
   </g>
   <g>
-    <rect x="60" y="420" width="500" height="360" fill="#E4EBEF"/>
-    <rect x="60" y="420" width="500" height="10" fill="#2C3E50"/>
-    <text x="90" y="465" font-size="26" font-weight="700" fill="#2C3E50">Concevoir et aménager</text>
-    <text x="90" y="495" font-size="26" font-weight="700" fill="#2C3E50">les situations de travail</text>
+    <rect x="60" y="420" width="500" height="360" fill="#DCE6EC"/>
+    <rect x="60" y="420" width="500" height="10" fill="#1F3B57"/>
+    <text x="90" y="465" font-size="26" font-weight="700" fill="#1F3B57">Concevoir et aménager</text>
+    <text x="90" y="495" font-size="26" font-weight="700" fill="#1F3B57">les situations de travail</text>
     <rect x="90" y="515" width="390" height="70" fill="#FFFFFF"/>
-    <circle cx="116" cy="550" r="18" fill="#2C3E50"/>
+    <circle cx="116" cy="550" r="18" fill="#1F3B57"/>
     <text x="116" y="556" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">1</text>
-    <text x="150" y="545" font-size="17" fill="#2C3E50">Réduire les contraintes au</text>
-    <text x="150" y="568" font-size="17" fill="#2C3E50">poste de travail</text>
+    <text x="150" y="545" font-size="17" fill="#1F3B57">Réduire les contraintes au</text>
+    <text x="150" y="568" font-size="17" fill="#1F3B57">poste de travail</text>
     <rect x="90" y="600" width="390" height="60" fill="#FFFFFF"/>
-    <circle cx="116" cy="630" r="18" fill="#2C3E50"/>
+    <circle cx="116" cy="630" r="18" fill="#1F3B57"/>
     <text x="116" y="636" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">2</text>
-    <text x="150" y="636" font-size="17" fill="#2C3E50">Concevoir des zones de travail</text>
+    <text x="150" y="636" font-size="17" fill="#1F3B57">Concevoir des zones de travail</text>
     <rect x="90" y="685" width="390" height="70" fill="#FFFFFF"/>
-    <circle cx="116" cy="720" r="18" fill="#2C3E50"/>
+    <circle cx="116" cy="720" r="18" fill="#1F3B57"/>
     <text x="116" y="726" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">3</text>
-    <text x="150" y="715" font-size="17" fill="#2C3E50">Adapter les espaces pour anticiper</text>
-    <text x="150" y="738" font-size="17" fill="#2C3E50">l’activité future (innover, créer)</text>
+    <text x="150" y="715" font-size="17" fill="#1F3B57">Adapter les espaces pour anticiper</text>
+    <text x="150" y="738" font-size="17" fill="#1F3B57">l’activité future (innover, créer)</text>
   </g>
   <g>
-    <rect x="640" y="420" width="500" height="360" fill="#E4EBEF"/>
-    <rect x="640" y="420" width="500" height="10" fill="#C17A5A"/>
-    <text x="720" y="465" font-size="26" font-weight="700" fill="#C17A5A">Organiser le travail</text>
+    <rect x="640" y="420" width="500" height="360" fill="#DCE6EC"/>
+    <rect x="640" y="420" width="500" height="10" fill="#C65D3B"/>
+    <text x="720" y="465" font-size="26" font-weight="700" fill="#C65D3B">Organiser le travail</text>
     <rect x="720" y="515" width="390" height="70" fill="#FFFFFF"/>
-    <circle cx="746" cy="550" r="18" fill="#C17A5A"/>
+    <circle cx="746" cy="550" r="18" fill="#C65D3B"/>
     <text x="746" y="556" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">4</text>
-    <text x="780" y="545" font-size="17" fill="#2C3E50">Adapter de nouvelles organisations</text>
-    <text x="780" y="568" font-size="17" fill="#2C3E50">du travail</text>
+    <text x="780" y="545" font-size="17" fill="#1F3B57">Adapter de nouvelles organisations</text>
+    <text x="780" y="568" font-size="17" fill="#1F3B57">du travail</text>
     <rect x="720" y="600" width="390" height="60" fill="#FFFFFF"/>
-    <circle cx="746" cy="630" r="18" fill="#C17A5A"/>
+    <circle cx="746" cy="630" r="18" fill="#C65D3B"/>
     <text x="746" y="636" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">5</text>
-    <text x="780" y="636" font-size="17" fill="#2C3E50">Agir sur les risques psychosociaux (RPS)</text>
+    <text x="780" y="636" font-size="17" fill="#1F3B57">Agir sur les risques psychosociaux (RPS)</text>
     <rect x="720" y="685" width="390" height="70" fill="#FFFFFF"/>
-    <circle cx="746" cy="720" r="18" fill="#C17A5A"/>
+    <circle cx="746" cy="720" r="18" fill="#C65D3B"/>
     <text x="746" y="726" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">6</text>
-    <text x="780" y="715" font-size="17" fill="#2C3E50">Adapter aux besoins des utilisateurs</text>
-    <text x="780" y="738" font-size="17" fill="#2C3E50">et des clients</text>
+    <text x="780" y="715" font-size="17" fill="#1F3B57">Adapter aux besoins des utilisateurs</text>
+    <text x="780" y="738" font-size="17" fill="#1F3B57">et des clients</text>
   </g>
   <g>
-    <rect x="60" y="920" width="500" height="360" fill="#E4EBEF"/>
-    <rect x="60" y="920" width="500" height="10" fill="#7A9B76"/>
-    <text x="90" y="965" font-size="26" font-weight="700" fill="#7A9B76">Évaluer et analyser</text>
-    <text x="90" y="995" font-size="26" font-weight="700" fill="#7A9B76">les risques</text>
+    <rect x="60" y="920" width="500" height="360" fill="#DCE6EC"/>
+    <rect x="60" y="920" width="500" height="10" fill="#4F7F5B"/>
+    <text x="90" y="965" font-size="26" font-weight="700" fill="#4F7F5B">Évaluer et analyser</text>
+    <text x="90" y="995" font-size="26" font-weight="700" fill="#4F7F5B">les risques</text>
     <rect x="90" y="1015" width="390" height="70" fill="#FFFFFF"/>
-    <circle cx="116" cy="1050" r="18" fill="#7A9B76"/>
+    <circle cx="116" cy="1050" r="18" fill="#4F7F5B"/>
     <text x="116" y="1056" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">7</text>
-    <text x="150" y="1045" font-size="17" fill="#2C3E50">Analyser les expositions aux risques</text>
-    <text x="150" y="1068" font-size="17" fill="#2C3E50">professionnels (DUERP)</text>
+    <text x="150" y="1045" font-size="17" fill="#1F3B57">Analyser les expositions aux risques</text>
+    <text x="150" y="1068" font-size="17" fill="#1F3B57">professionnels (DUERP)</text>
     <rect x="90" y="1100" width="390" height="70" fill="#FFFFFF"/>
-    <circle cx="116" cy="1135" r="18" fill="#7A9B76"/>
+    <circle cx="116" cy="1135" r="18" fill="#4F7F5B"/>
     <text x="116" y="1141" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">8</text>
-    <text x="150" y="1130" font-size="17" fill="#2C3E50">Analyser les accidents du travail</text>
-    <text x="150" y="1153" font-size="17" fill="#2C3E50">et les maladies professionnelles</text>
+    <text x="150" y="1130" font-size="17" fill="#1F3B57">Analyser les accidents du travail</text>
+    <text x="150" y="1153" font-size="17" fill="#1F3B57">et les maladies professionnelles</text>
   </g>
   <g>
-    <rect x="640" y="920" width="500" height="360" fill="#E4EBEF"/>
-    <rect x="640" y="920" width="500" height="10" fill="#5A7A8C"/>
-    <text x="720" y="965" font-size="26" font-weight="700" fill="#5A7A8C">Former et accompagner</text>
-    <text x="720" y="995" font-size="26" font-weight="700" fill="#5A7A8C">dans l’emploi</text>
+    <rect x="640" y="920" width="500" height="360" fill="#DCE6EC"/>
+    <rect x="640" y="920" width="500" height="10" fill="#3E6B8A"/>
+    <text x="720" y="965" font-size="26" font-weight="700" fill="#3E6B8A">Former et accompagner</text>
+    <text x="720" y="995" font-size="26" font-weight="700" fill="#3E6B8A">dans l’emploi</text>
     <rect x="720" y="1015" width="390" height="70" fill="#FFFFFF"/>
-    <circle cx="746" cy="1050" r="18" fill="#5A7A8C"/>
+    <circle cx="746" cy="1050" r="18" fill="#3E6B8A"/>
     <text x="746" y="1056" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">9</text>
-    <text x="780" y="1045" font-size="17" fill="#2C3E50">Former les salariés à la prévention</text>
-    <text x="780" y="1068" font-size="17" fill="#2C3E50">des risques</text>
+    <text x="780" y="1045" font-size="17" fill="#1F3B57">Former les salariés à la prévention</text>
+    <text x="780" y="1068" font-size="17" fill="#1F3B57">des risques</text>
     <rect x="720" y="1100" width="390" height="70" fill="#FFFFFF"/>
-    <circle cx="746" cy="1135" r="18" fill="#5A7A8C"/>
+    <circle cx="746" cy="1135" r="18" fill="#3E6B8A"/>
     <text x="746" y="1141" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">10</text>
-    <text x="780" y="1130" font-size="17" fill="#2C3E50">Maintenir en emploi les salariés</text>
-    <text x="780" y="1153" font-size="17" fill="#2C3E50">en situation de handicap</text>
+    <text x="780" y="1130" font-size="17" fill="#1F3B57">Maintenir en emploi les salariés</text>
+    <text x="780" y="1153" font-size="17" fill="#1F3B57">en situation de handicap</text>
   </g>
   <g>
     <circle cx="600" cy="850" r="132" fill="#FFFFFF"/>
-    <circle cx="600" cy="850" r="120" fill="none" stroke="#C17A5A" stroke-width="5"/>
-    <circle cx="600" cy="850" r="105" fill="#2C3E50"/>
+    <circle cx="600" cy="850" r="120" fill="none" stroke="#C65D3B" stroke-width="5"/>
+    <circle cx="600" cy="850" r="105" fill="#1F3B57"/>
     <text x="600" y="825" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">L’ergonome</text>
     <text x="600" y="860" text-anchor="middle" font-size="16" fill="#FFFFFF">adapter le travail à l’humain,</text>
     <text x="600" y="885" text-anchor="middle" font-size="16" fill="#FFFFFF">en partant de l’activité réelle</text>
@@ -120,5 +120,5 @@
   <rect x="60" y="1330" width="1080" height="110" rx="20" fill="url(#banner)"/>
   <text x="600" y="1378" text-anchor="middle" font-size="26" font-weight="700" fill="#FFFFFF">Une démarche humaine, pragmatique et participative</text>
   <text x="600" y="1412" text-anchor="middle" font-size="18" fill="#FFFFFF">Transformer en recherchant le consensus, pour un travail durable et sain</text>
-  <text x="600" y="1495" text-anchor="middle" font-size="16" fill="#5A7A8C">Préva Ergo — Prévention des risques professionnels et ergonomie</text>
+  <text x="600" y="1495" text-anchor="middle" font-size="16" fill="#3E6B8A">Préva Ergo — Prévention des risques professionnels et ergonomie</text>
 </svg>

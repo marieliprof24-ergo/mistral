@@ -16,10 +16,10 @@ Le logo est fourni dans `logo.svg`.
 
 | Couleur | Hex | Usage |
 | --- | --- | --- |
-| Bleu ardoise | `#2C3E50` | Structure, titres et confiance |
-| Vert sauge | `#7A9B76` | Santé, prévention et durable |
-| Terre cuite | `#C17A5A` | Accent humain et énergétique |
-| Bleu grisé | `#5A7A8C` | Textes secondaires et accompagnement |
+| Bleu ardoise | `#1F3B57` | Structure, titres et confiance |
+| Vert sauge | `#4F7F5B` | Santé, prévention et durable |
+| Terre cuite | `#C65D3B` | Accent humain et énergétique |
+| Bleu grisé | `#3E6B8A` | Textes secondaires et accompagnement |
 | Crème | `#F5F1E8` | Fonds doux et lisibles |
 | Blanc | `#FFFFFF` | Cartes et contenus |
 

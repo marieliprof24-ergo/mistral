@@ -40,6 +40,8 @@ Le logo est fourni dans `logo.svg`.
 
 `humain` · `pragmatique` · `participatif` · `bienveillant` · `durable` · `expert`
 
-## Maquette
+## Pages
 
-`maquette.svg` propose une première infographie inspirée d’une structure en quadrants, avec un cercle central pour positionner l’ergonome au cœur de la démarche.
+Le dossier `pages/` contient les 11 pages refondues à partir du PDF « Ergonomie au poste de travail ».
+
+`preva-ergo-ergonomie.pdf` regroupe ces 11 pages.

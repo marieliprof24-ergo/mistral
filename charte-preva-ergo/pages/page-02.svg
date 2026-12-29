@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123" viewBox="0 0 794 1123" font-family="Lato, Source Sans Pro, Arial, sans-serif">
+  <title>Page 2 — Préva Ergo</title>
+  <rect x="0" y="0" width="794" height="1123" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="14" height="1123" fill="#C65D3B"/>
+  <text x="48" y="58" font-size="24" fill="#1F3B57" font-weight="700">préva ergo</text>
+  <text x="48" y="82" font-size="11" fill="#3E6B8A">Ergonomie et prévention des risques</text>
+  <text x="700" y="58" font-size="14" fill="#3E6B8A">02 / 11</text>
+  <text x="48" y="140" font-size="14" fill="#C65D3B" font-weight="700">FACETTE 01</text>
+  <text x="48" y="190" font-size="32" fill="#1F3B57" font-weight="700">Réduire les contraintes</text>
+  <text x="48" y="232" font-size="32" fill="#1F3B57" font-weight="700">au poste de travail</text>
+  <line x1="48" y1="1040" x2="746" y2="1040" stroke="#3E6B8A" stroke-width="1" stroke-linecap="round"/>
+  <text x="48" y="1075" font-size="12" fill="#3E6B8A">Préva Ergo — Ergonomie au poste de travail</text>
+  <rect x="48" y="340" width="698" height="560" fill="#DCE6EC"/>
+  <rect x="220" y="600" width="360" height="24" fill="#1F3B57"/>
+  <line x1="240" y1="624" x2="240" y2="770" stroke="#1F3B57" stroke-width="12" stroke-linecap="round"/>
+  <line x1="560" y1="624" x2="560" y2="770" stroke="#1F3B57" stroke-width="12" stroke-linecap="round"/>
+  <rect x="300" y="700" width="120" height="20" fill="#C65D3B"/>
+  <rect x="300" y="620" width="20" height="100" fill="#C65D3B"/>
+  <line x1="360" y1="720" x2="360" y2="790" stroke="#C65D3B" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="450" cy="500" r="36" fill="#C65D3B"/>
+  <line x1="450" y1="536" x2="450" y2="650" stroke="#C65D3B" stroke-width="18" stroke-linecap="round"/>
+  <line x1="450" y1="570" x2="540" y2="600" stroke="#C65D3B" stroke-width="14" stroke-linecap="round"/>
+  <line x1="450" y1="650" x2="510" y2="700" stroke="#C65D3B" stroke-width="14" stroke-linecap="round"/>
+</svg>
